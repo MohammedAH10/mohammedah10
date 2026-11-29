@@ -259,19 +259,23 @@ Computer vision application exploring human pose estimation and object detection
 
 <!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
 
+
 <h2 align="center">
   <img src="https://img.shields.io/badge/06-GITHUB%20ANALYTICS-00BFFF?style=flat-square&labelColor=06152B"/>
 </h2>
 
+<!-- GitHub Stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohammedAH10&show_icons=true&hide_border=true&bg_color=020817&title_color=00BFFF&text_color=B5D7F5&icon_color=008CFF&ring_color=00BFFF" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedAH10&layout=compact&hide_border=true&bg_color=020817&title_color=00BFFF&text_color=B5D7F5" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=MohammedAH10&show_icons=true&hide_border=true&bg_color=020817&title_color=00BFFF&text_color=B5D7F5&icon_color=008CFF&ring_color=00BFFF&cache_seconds=21600" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedAH10&layout=compact&hide_border=true&bg_color=020817&title_color=00BFFF&text_color=B5D7F5&cache_seconds=21600" height="170"/>
 </p>
 
+<!-- GitHub Streak -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohammedAH10&hide_border=true&background=020817&ring=00BFFF&fire=008CFF&currStreakLabel=00BFFF&sideLabels=75D9FF&currStreakNum=EAF6FF&sideNums=B5D7F5&dates=7195B8" width="75%"/>
+  <img src="https://streak-stats.demolab.com?user=MohammedAH10&hide_border=true&background=020817&ring=00BFFF&fire=008CFF&currStreakLabel=00BFFF&sideLabels=75D9FF&currStreakNum=EAF6FF&sideNums=B5D7F5&dates=7195B8" width="75%"/>
 </p>
 
+<!-- Contribution Activity -->
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohammedAH10&bg_color=020817&color=75D9FF&line=008CFF&point=00D4FF&area=true&area_color=063B75&hide_border=true" width="100%"/>
 </p>
